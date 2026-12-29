@@ -1,16 +1,17 @@
-sudo apt install gcc g++
+$ sudo apt install gcc g++
 
-gcc hello.c
--->
-a.out
+# Niet gebruiken, anders komt excutable "hello" WEL in de repo op GitHub.
+# $ gcc -o hello hello.c
+# -->
+# $ hello
 
-gcc -o hello hello.c
+# Deze gebruiken, door .gitignore komt "a.out" NIET in de repo op GitHub.
+$ gcc hello.c
 -->
-hello
+$ a.out
 
-./hello
+$ ./a.out
 -->
-karel@pc07:~/Projecten/C$ ./hello 
 
 Hello World!
-karel@pc07:~/Projecten/C$
+$

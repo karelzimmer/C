@@ -1,7 +1,7 @@
 $ sudo apt install gcc g++
 
 # Niet gebruiken, anders komt excutable "hello" WEL in de repo op GitHub.
-# $ gcc -o hello hello.c
+# $ gcc hello.c -o hello
 # -->
 # $ hello
 

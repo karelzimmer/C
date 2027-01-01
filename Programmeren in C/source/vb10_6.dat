@@ -1,0 +1,22 @@
+Een testfile voor ftell() en fseek() :
+#pagina
+Een klein verhaaltje als test voor fseek() en ftell()
+bla bla bla 
+
+............. dit is pagina 1 .........................
+#pagina
+Een klein verhaaltje als test voor fseek() en ftell()
+bla bla bla 
+
+............. dit is pagina 2 .........................
+#pagina
+Een klein verhaaltje als test voor fseek() en ftell()
+bla bla bla 
+
+............. dit is pagina 3 .........................
+#pagina
+Een klein verhaaltje als test voor fseek() en ftell()
+bla bla bla 
+
+............. dit is pagina 4 .........................
+

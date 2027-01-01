@@ -1,6 +1,6 @@
 # C
 
-My Bash scripts.
+My C programs.
 
 Zelfstudie Programmeertaal C.
 

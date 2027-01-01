@@ -4,8 +4,6 @@ Mijn C programma's.
 
 Zelfstudie Programmeertaal C.
 
-De programmeertaal C - Jesse op den Brouw, 2026
-[https://github.com/jesseopdenbrouw/book_c](https://github.com/jesseopdenbrouw/book_c)
+[De programmeertaal C](https://github.com/jesseopdenbrouw/book_c) - Jesse op den Brouw, 2026
 
-Programmeren in C - Hans Welleman, 1993
-[https://icozct.tudelft.nl/TUD_CT/software/programmeren/](https://icozct.tudelft.nl/TUD_CT/software/programmeren/)
+[Programmeren in C](https://icozct.tudelft.nl/TUD_CT/software/programmeren/) - Hans Welleman, 1993

@@ -1,6 +1,6 @@
 # C
 
-My C programs.
+Mijn C programma's.
 
 Zelfstudie Programmeertaal C.
 

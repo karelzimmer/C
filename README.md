@@ -1,8 +1,6 @@
 # C
 
-Mijn C programma's.
-
-Zelfstudie Programmeertaal C.
+Zelfstudie Programmeren in C.
 
 [De programmeertaal C](https://github.com/jesseopdenbrouw/book_c) - Jesse op den Brouw, 2026
 
